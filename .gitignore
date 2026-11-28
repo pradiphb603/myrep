@@ -1,4 +1,4 @@
-./mcp_server_demo/output.gds
-./output.gds
+mcp_server_demo/output.gds
+*.gds
 __pycache__/
 
